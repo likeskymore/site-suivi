@@ -63,13 +63,18 @@ La validation du projet se fera à travers des scénarios d’utilisation repré
 
 Les principaux critères d’évaluation seront :
 
-- l’intégration des fonctionnalités essentielles de ChainForge dans PromptStudio ;
-- la fiabilité de l’exécution des workflows avec plusieurs modèles et configurations ;
-- la clarté du suivi de la progression des expériences ;
-- la pertinence des métriques de latence et d’utilisation des tokens ;
+- l’intégration des fonctionnalités essentielles de ChainForge dans PromptStudio
+- la fiabilité de l’exécution des workflows avec plusieurs modèles et configurations
+- la clarté du suivi de la progression des expériences
+- la pertinence des métriques de latence et d’utilisation des tokens
 - la capacité du tableau de bord à fournir une vue d’ensemble de l’exécution des expériences.
 
 La validation vise ainsi à vérifier que les fonctionnalités intégrées dans PromptStudio fonctionnent correctement et que le tableau de bord fournit les informations nécessaires pour suivre efficacement l’exécution des expériences.
+
+## Documents
+
+- [Consulter le PDF de mise en commun 1](assets/miseEnCommun1.pdf)
+- [Consulter le PDF de mise en commun 2](assets/miseEnCommun2.pdf)
 
 ## Échéancier
 
@@ -81,6 +86,6 @@ La validation vise ainsi à vérifier que les fonctionnalités intégrées dans 
 | Exploration du codebase et intégration initiale des fonctionnalités de ChainForge dans PromptStudio | 01 sept. | 28 sept. | Évaluateurs, processeurs et calcul des tokens intégrés | ✅ Terminé |
 | Architecture des évaluateurs LLM et Multi-Evaluator | 01 oct. | 13 oct. | Architecture récursive et persistance spécialisées | ✅ Terminé |
 | Intégration des processeurs et validation backend | 15 oct. | 28 oct. | Flux Dataset/Split/Join et tests ChainForge validés | ✅ Terminé |
-| Support des variables et développement initial du frontend | 01 nov. | 14 nov. | Support des metavars et base du tableau de bord | ⏳ À venir |
-<!-- | Suivi en temps réel et page de monitoring | 15 nov. | 28 nov. | Flux SSE, ExperimentRunState et visualisations | ✅ Terminé | -->
+| Support des variables et développement initial du frontend | 01 nov. | 14 nov. | Support des metavars et base du tableau de bord | ✅ Terminé |
+<!-- | Suivi en temps réel et page de monitoring | 15 nov. | 28 nov. | Flux SSE, ExperimentRunState et visualisations | ⏳ À venir | -->
 <!-- | Métriques de performance et de latence | 01 déc. | 14 déc. | Modèles utilisés, tokens et latences P50/P95/P99 | ✅ Terminé | -->

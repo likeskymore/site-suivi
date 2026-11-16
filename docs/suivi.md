@@ -258,7 +258,7 @@ title: Suivi du projet
     - Les données nécessaires étaient déjà transmises dans `markerDict`, mais leur distinction n’était pas conservée lors de la conversion.
     - La formulation du code du Simple Evaluator restait incorrecte dans certains cas et devait être reprise la semaine suivante.
 
-<!-- ## Semaine 10 — (2-8 Novembre)
+## Semaine 10 — (2-8 Novembre)
 
 ### Objectifs de la période
 - Finaliser la formulation du code du Simple Evaluator.
@@ -284,9 +284,9 @@ title: Suivi du projet
 
 !!! warning "Difficultés"
     - La première formulation du code ne vérifiait pas si la valeur sélectionnée était une variable ou une metavariable avant de générer le JavaScript.
-    - L’architecture initiale du frontend permettait trop directement les opérations d’écriture et devait être réorientée. -->
+    - L’architecture initiale du frontend permettait trop directement les opérations d’écriture et devait être réorientée.
 
-<!-- ## Semaine 11 — (9-15 Novembre)
+## Semaine 11 — (9-15 Novembre)
 
 ### Objectifs de la période
 - Mettre en place le suivi en temps réel des expériences.
@@ -313,7 +313,7 @@ title: Suivi du projet
 ### Difficultés rencontrées
 
 !!! warning "Difficultés"
-    - L’état devait être mis à jour tout au long de l’exécution sans perdre les informations sur les requêtes réussies, échouées ou réessayées. -->
+    - L’état devait être mis à jour tout au long de l’exécution sans perdre les informations sur les requêtes réussies, échouées ou réessayées.
 
 <!-- ## Semaine 12 — (16-22 Novembre)
 
