@@ -315,7 +315,7 @@ title: Suivi du projet
 !!! warning "Difficultés"
     - L’état devait être mis à jour tout au long de l’exécution sans perdre les informations sur les requêtes réussies, échouées ou réessayées.
 
-<!-- ## Semaine 12 — (16-22 Novembre)
+## Semaine 12 — (16-22 Novembre)
 
 ### Objectifs de la période
 - Construire le contenu principal de la page de monitoring.
@@ -341,9 +341,9 @@ title: Suivi du projet
 ### Difficultés rencontrées
 
 !!! warning "Difficultés"
-    - Les mises à jour fréquentes de l’état pouvaient produire un trafic réseau et un traitement excessifs côté frontend. -->
+    - Les mises à jour fréquentes de l’état pouvaient produire un trafic réseau et un traitement excessifs côté frontend.
 
-<!-- ## Semaine 13 — (23-29 Novembre)
+## Semaine 13 — (23-29 Novembre)
 
 ### Objectifs de la période
 - Compléter les indicateurs de performance du monitoring.
@@ -366,7 +366,7 @@ title: Suivi du projet
 ### Difficultés rencontrées
 
 !!! warning "Difficultés"
-    - Les indicateurs doivent rester cohérents pendant qu’une expérience est encore en cours et que ses valeurs évoluent. -->
+    - Les indicateurs doivent rester cohérents pendant qu’une expérience est encore en cours et que ses valeurs évoluent.
 
 <!-- ## Semaine 14 — (30 Novembre-6 Décembre)
 
