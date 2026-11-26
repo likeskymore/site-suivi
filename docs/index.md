@@ -75,7 +75,7 @@ La validation vise ainsi à vérifier que les fonctionnalités intégrées dans 
 
 - [Consulter le PDF de mise en commun 1](assets/miseEnCommun1.pdf)
 - [Consulter le PDF de mise en commun 2](assets/miseEnCommun2.pdf)
-- [Consulter le PDF de mise en commun 2](assets/miseEnCommun3.pdf)
+- [Consulter le PDF de mise en commun 3](assets/miseEnCommun3.pdf)
 
 ## Échéancier
 
